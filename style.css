@@ -308,3 +308,4 @@ input[type=date]{color-scheme:dark}
 .loading,.none,.empty{color:var(--muted)}
 .burst{color:#1b120d;background:var(--gold2)}
 .cta{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b120d}
+.brand img{height:54px}
