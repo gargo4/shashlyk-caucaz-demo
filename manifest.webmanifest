@@ -1,0 +1,33 @@
+{
+ "id": "/",
+ "name": "Шашлык Кавказ — шашлык и гриль на углях",
+ "short_name": "Шашлык Кавказ",
+ "description": "Шашлык, люля и гриль на углях. Заказ сразу в WhatsApp.",
+ "lang": "ru",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#100a08",
+ "theme_color": "#100a08",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/img/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

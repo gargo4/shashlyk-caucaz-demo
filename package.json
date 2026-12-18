@@ -1,0 +1,8 @@
+{
+  "name": "shashlyk-caucaz",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Меню шашлычной «Шашлык Кавказ» с админкой. Блюда, баннеры и фото хранятся в Vercel Blob.",
+  "dependencies": { "@vercel/blob": "^1.1.1" },
+  "engines": { "node": ">=20" }
+}
