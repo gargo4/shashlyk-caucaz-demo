@@ -7,38 +7,28 @@
   },
   {
    "id": "grill",
-   "name": "Гриль и люля",
+   "name": "Гриль",
    "icon": "🔥"
   },
   {
-   "id": "sets",
-   "name": "Сеты",
-   "icon": "🍖"
+   "id": "chicken",
+   "name": "Курица",
+   "icon": "🍗"
   },
   {
-   "id": "salads",
-   "name": "Салаты и закуски",
-   "icon": "🥗"
+   "id": "street",
+   "name": "Шаурма и бургеры",
+   "icon": "🌯"
+  },
+  {
+   "id": "pizza",
+   "name": "Пицца",
+   "icon": "🍕"
   },
   {
    "id": "sides",
    "name": "Гарниры",
-   "icon": "🥔"
-  },
-  {
-   "id": "bread",
-   "name": "Хлеб",
-   "icon": "🫓"
-  },
-  {
-   "id": "sauce",
-   "name": "Соусы",
-   "icon": "🌶️"
-  },
-  {
-   "id": "drinks",
-   "name": "Напитки",
-   "icon": "🥤"
+   "icon": "🍟"
   }
  ],
  "products": [
@@ -47,202 +37,94 @@
    "cat": "shashlyk",
    "name": "Шашлык из баранины",
    "price": 690,
-   "img": "/img/baranina.jpg",
+   "img": "/img/shashlyk.jpg",
    "badge": "",
    "weight": "300 г",
-   "desc": "Корейка и мякоть ягнёнка, маринад на луке, жарим на углях.",
+   "desc": "Сочные куски на шампуре, маринад на луке, жарим на углях.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p2",
    "cat": "shashlyk",
-   "name": "Шашлык из говядины",
-   "price": 650,
-   "img": "/img/govyadina.jpg",
+   "name": "Курица на мангале",
+   "price": 520,
+   "img": "/img/kuritsa-mangal.jpg",
    "badge": "",
-   "weight": "300 г",
-   "desc": "Мраморная говяжья мякоть, сочная и мягкая.",
+   "weight": "400 г",
+   "desc": "Курица в пряном маринаде с паприкой, прямо с углей.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p3",
-   "cat": "shashlyk",
-   "name": "Шашлык из курицы",
-   "price": 450,
-   "img": "/img/kuritsa.jpg",
+   "cat": "grill",
+   "name": "Стейк из говядины",
+   "price": 1490,
+   "img": "/img/steak.jpg",
    "badge": "",
-   "weight": "300 г",
-   "desc": "Бедро без кости в пряном маринаде.",
+   "weight": "350 г",
+   "desc": "Стейк на кости, нарезка, зелень и чесночное масло.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p4",
-   "cat": "shashlyk",
-   "name": "Куриные крылышки",
-   "price": 490,
-   "img": "/img/krylya.jpg",
+   "cat": "chicken",
+   "name": "Курица в панировке",
+   "price": 450,
+   "img": "/img/kuritsa-panir.jpg",
    "badge": "",
-   "weight": "400 г",
-   "desc": "Хрустящие крылья на углях с паприкой.",
+   "weight": "500 г",
+   "desc": "Хрустящие голени и крылья в золотистой панировке.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p5",
-   "cat": "grill",
-   "name": "Люля-кебаб из баранины",
-   "price": 520,
-   "img": "/img/lyulya.jpg",
+   "cat": "street",
+   "name": "Шаурма с курицей",
+   "price": 350,
+   "img": "/img/shaurma.jpg",
    "badge": "",
-   "weight": "250 г",
-   "desc": "Рубленая баранина с курдюком и зеленью.",
+   "weight": "350 г",
+   "desc": "Курица гриль, овощи, соус, поджаренный лаваш.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p6",
-   "cat": "grill",
-   "name": "Люля-кебаб из курицы",
-   "price": 420,
-   "img": "/img/lyulya-kur.jpg",
+   "cat": "street",
+   "name": "Бургер «Кавказ»",
+   "price": 490,
+   "img": "/img/burger.jpg",
    "badge": "",
-   "weight": "250 г",
-   "desc": "Нежный рубленый цыплёнок с луком.",
+   "weight": "320 г",
+   "desc": "Говяжья котлета, сыр чеддер, овощи, маринованный огурец.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p7",
-   "cat": "grill",
-   "name": "Овощи на мангале",
-   "price": 350,
-   "img": "/img/ovoshchi.jpg",
+   "cat": "pizza",
+   "name": "Пицца «Ассорти»",
+   "price": 790,
+   "img": "/img/pizza.jpg",
    "badge": "",
-   "weight": "300 г",
-   "desc": "Перец, баклажан, помидоры, кабачок.",
+   "weight": "30 см",
+   "desc": "Пепперони, говяжий фарш, грибы, перец, моцарелла.",
    "inStock": true,
    "from": false
   },
   {
    "id": "p8",
-   "cat": "sets",
-   "name": "Сет «На компанию»",
-   "price": 2900,
-   "img": "/img/set.jpg",
-   "badge": "",
-   "weight": "1,5 кг",
-   "desc": "Баранина, курица, люля, овощи и лаваш на 4–5 человек.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p9",
-   "cat": "salads",
-   "name": "Салат «Кавказский»",
-   "price": 320,
-   "img": "/img/salat.jpg",
-   "badge": "",
-   "weight": "250 г",
-   "desc": "Помидоры, огурцы, лук, зелень, гранат.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p10",
-   "cat": "salads",
-   "name": "Соленья ассорти",
-   "price": 380,
-   "img": "/img/solenya.jpg",
-   "badge": "",
-   "weight": "400 г",
-   "desc": "Огурцы, помидоры, капуста, черемша.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p11",
    "cat": "sides",
-   "name": "Картофель на углях",
-   "price": 250,
-   "img": "/img/kartofel.jpg",
+   "name": "Картофель фри с соусами",
+   "price": 290,
+   "img": "/img/fri.jpg",
    "badge": "",
    "weight": "250 г",
-   "desc": "Печёный картофель с салом и зеленью.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p12",
-   "cat": "bread",
-   "name": "Лаваш",
-   "price": 60,
-   "img": "/img/lavash.jpg",
-   "badge": "",
-   "weight": "1 шт",
-   "desc": "Тонкий армянский лаваш.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p13",
-   "cat": "bread",
-   "name": "Чурек",
-   "price": 80,
-   "img": "/img/churek.jpg",
-   "badge": "",
-   "weight": "1 шт",
-   "desc": "Горячий хлеб из тандыра.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p14",
-   "cat": "sauce",
-   "name": "Аджика",
-   "price": 60,
-   "img": "/img/adzhika.jpg",
-   "badge": "",
-   "weight": "50 г",
-   "desc": "Острая домашняя аджика.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p15",
-   "cat": "sauce",
-   "name": "Ткемали",
-   "price": 70,
-   "img": "/img/tkemali.jpg",
-   "badge": "",
-   "weight": "50 г",
-   "desc": "Кисло-сладкий сливовый соус.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p16",
-   "cat": "drinks",
-   "name": "Айран",
-   "price": 120,
-   "img": "/img/airan.jpg",
-   "badge": "",
-   "weight": "0,5 л",
-   "desc": "Холодный, слегка солёный.",
-   "inStock": true,
-   "from": false
-  },
-  {
-   "id": "p17",
-   "cat": "drinks",
-   "name": "Морс домашний",
-   "price": 150,
-   "img": "/img/mors.jpg",
-   "badge": "",
-   "weight": "0,5 л",
-   "desc": "Клюква и брусника.",
+   "desc": "Хрустящий фри и пять соусов на выбор.",
    "inStock": true,
    "from": false
   }
@@ -253,24 +135,24 @@
    "title": "Шашлык из баранины",
    "text": "Жарим на углях при вас — горячим к столу.",
    "burst": "",
-   "img": "/img/baranina.jpg",
+   "img": "/img/shashlyk.jpg",
    "product": "p1"
   },
   {
    "label": "",
-   "title": "Сет на компанию",
-   "text": "1,5 кг мяса, овощи и лаваш на 4–5 человек.",
+   "title": "Стейк из говядины",
+   "text": "На кости, с зеленью и чесночным маслом.",
    "burst": "",
-   "img": "/img/set.jpg",
-   "product": "p8"
+   "img": "/img/steak.jpg",
+   "product": "p3"
   },
   {
    "label": "",
-   "title": "Люля-кебаб",
-   "text": "Рубленая баранина с зеленью, прямо с мангала.",
+   "title": "Бургер «Кавказ»",
+   "text": "Сочная говяжья котлета и чеддер.",
    "burst": "",
-   "img": "/img/lyulya.jpg",
-   "product": "p5"
+   "img": "/img/burger.jpg",
+   "product": "p6"
   }
  ]
 }
